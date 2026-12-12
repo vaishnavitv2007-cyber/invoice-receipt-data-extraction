@@ -1,0 +1,6 @@
+{
+  "name": "LedgerLens — Invoice & Receipt Extraction",
+  "description": "Invoice and receipt data extraction using OCR, Google Gemini, deterministic rule-based validation, heuristic confidence scoring, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
